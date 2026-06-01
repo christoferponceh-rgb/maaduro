@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primera Página Web</title>
+    <style>
+        /* === RESET Y ESTILOS BASE === */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            /* Aplicamos el cursor personalizado a toda la página */
+            cursor: url('maduroca.png') 16 16, auto;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        a, button {
+            /* Cambiamos el cursor a tipo "pointer" al pasar sobre enlaces */
+            cursor: url('madurocb.png') 16 16, pointer;
+            color: #0056b3;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: #003d82;
+        }
+
+        /* === NAVEGACIÓN === */
+        nav {
+            background-color: #2c3e50;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: #ffffff;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+        }
+
+        nav ul li a:hover {
+            background-color: #34495e;
+            text-decoration: none;
+        }
+
+        /* === CONTENEDORES Y SECCIONES === */
+        section {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .banner {
+            text-align: center;
+            background-color: #e9ecef;
+            margin-top: 2rem;
+        }
+
+        /* === TIPOGRAFÍA === */
+        h1, h2, h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+        }
+
+        h2 {
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        /* === LISTAS Y CRONOLOGÍA === */
+        ul, ol {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.8rem;
+        }
+
+        .timeline li strong {
+            display: block;
+            color: #e74c3c;
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        /* === SECCIÓN DE MEMES (Definiciones) === */
+        dt {
+            font-size: 1.2rem;
+            color: #e67e22;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        dd {
+            margin-left: 0;
+            background-color: #f8f9fa;
+            padding: 1rem;
+            border-left: 4px solid #e67e22;
+            border-radius: 0 4px 4px 0;
+        }
+
+        /* === IMÁGENES Y FIGURAS === */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+            display: block;
+            margin: 1rem auto;
+        }
+
+        figure {
+            margin: 1.5rem 0;
+            text-align: center;
+        }
+
+        figcaption {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            margin-top: 0.5rem;
+            font-style: italic;
+        }
+
+        /* === OTROS ELEMENTOS === */
+        .referencia-video {
+            background-color: #e2e3e5;
+            padding: 1rem;
+            border-radius: 6px;
+            margin-top: 2rem;
+            border-left: 4px solid #3498db;
+        }
+
+        /* === FOOTER === */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #2c3e50;
+            color: #ffffff;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#seccion-ascenso">Ascenso al poder</a></li>
+            <li><a href="#seccion-desastre">El desastre en el país</a></li>
+            <li><a href="#seccion-captura">La captura de madurito</a></li>
+            <li><a href="#seccion-memes">Memes :v</a></li>
+        </ul>
+    </nav>
+
+    <section class="banner">
+        <h1>Bienvenidos a Nuestro Sitio Web sobre Nicolás Maduro</h1>
+        <p>Te contamos su historia y memes.</p>
+        <img src="nicolas.gif" alt="nico gif" width="300" height="200">
+    </section>
+
+    <section id="seccion-ascenso">
+        <article class="historia-maduro">
+            <h2>El ascenso de Nicolás Maduro al poder</h2>
+            
+            <p>El camino de Nicolás Maduro hacia la presidencia de Venezuela no fue el de un líder carismático independiente, sino el resultado de una prolongada lealtad política a Hugo Chávez, quien lo seleccionó personalmente como su heredero frente a una enfermedad terminal.</p>
+            
+            <p>Antes de ingresar al círculo central de poder, Maduro fue conductor del sistema de transporte público (Metrobús) en Caracas y un activo dirigente sindical. Conoció a Chávez en la década de los 90 mientras el exmilitar cumplía condena en prisión por el intento de golpe de Estado de 1992, convirtiéndose desde entonces en uno de sus colaboradores más cercanos.</p>
+
+            <h3>Cronología de su llegada al poder</h3>
+            
+            <ul class="timeline">
+                <li>
+                    <strong><time datetime="2006">1999 - 2006</time>: Consolidación legislativa</strong>
+                    <p>Tras participar como constituyente en 1999, fue elegido diputado de la Asamblea Nacional. Su disciplina dentro del chavismo lo llevó a ocupar la presidencia de este órgano legislativo entre 2005 y 2006.</p>
+                </li>
+                <li>
+                    <strong><time datetime="2012">2006 - 2012</time>: Canciller de la República</strong>
+                    <p>Chávez lo designó Ministro de Relaciones Exteriores. Durante estos seis años se convirtió en la cara diplomática de Venezuela, encargado de ejecutar la política internacional del gobierno y fortalecer alianzas estratégicas.</p>
+                </li>
+                <li>
+                    <strong><time datetime="2012-10">Octubre de 2012</time>: Ascenso a la Vicepresidencia</strong>
+                    <p>Días después de que Chávez ganara su última reelección presidencial —ya padeciendo un cáncer avanzado—, nombró a Maduro como Vicepresidente Ejecutivo de la República, colocándolo directamente como el segundo al mando.</p>
+                </li>
+                <li>
+                    <strong><time datetime="2012-12-08">8 de diciembre de 2012</time>: La designación como sucesor</strong>
+                    <p>Antes de viajar a Cuba para someterse a una intervención quirúrgica crítica, Chávez realizó una cadena nacional. Allí pidió expresamente a sus simpatizantes que, si él quedaba inhabilitado, votaran por Nicolás Maduro como presidente. Esta fue su última aparición pública.</p>
+                </li>
+                <li>
+                    <strong><time datetime="2013-03-05">5 de marzo de 2013</time>: Muerte de Chávez y presidencia interina</strong>
+                    <p>El gobierno venezolano anunció oficialmente el fallecimiento de Hugo Chávez. Maduro asumió la presidencia de forma interina (generando debates constitucionales con la oposición sobre si el cargo correspondía al presidente de la Asamblea) y convocó a elecciones en el plazo de un mes.</p>
+                </li>
+                <li>
+                    <strong><time datetime="2013-04-14">14 de abril de 2013</time>: La elección presidencial</strong>
+                    <p>Apelando directamente al testamento político y la memoria de Chávez, Maduro se enfrentó al candidato de la coalición opositora, Henrique Capriles. Consiguió la victoria por un margen mínimo: <strong>50,61%</strong> de los votos frente al <strong>49,12%</strong> de Capriles (una diferencia de poco más de 200.000 votos). Fue juramentado oficialmente el 19 de abril de 2013.</p>
+                </li>
+            </ul>
+
+            <div class="referencia-video">
+                <p>
+                    <strong>Registro histórico:</strong> 
+                    <a href="https://www.youtube.com/watch?v=qGgKP2rZRFs" target="_blank" rel="noopener noreferrer">
+                        Cadena nacional donde Hugo Chávez nombra sucesor a Nicolás Maduro
+                    </a>
+                </p>
+                <p>Este registro en video documenta el anuncio público de diciembre de 2012 que cimentó el respaldo popular de Maduro y definió de forma irreversible la transición de poder en Venezuela.</p>
+            </div>
+        </article>
+    </section>
+
+    <section id="seccion-desastre">
+        <article class="crisis-venezuela-2013">
+            <header>
+                <h2>El declive económico, social y humanitario de Venezuela desde 2013</h2>
+                <p class="introduccion">
+                    A partir de 2013, con la llegada de Nicolás Maduro a la presidencia, Venezuela inició una transición acelerada desde una situación de estancamiento y vulnerabilidad económica hacia un colapso sistémico sin precedentes en la región. Lo que el gobierno bautizó como "guerra económica" externa fue, según el consenso de analistas y organismos internacionales, el resultado de años de controles rígidos, expropiaciones y un manejo fiscal insostenible que estalló al combinarse con factores externos.
+                </p>
+            </header>
+
+            <section class="desplome-economico">
+                <h3>1. El Desplome Económico (2013 - 2020)</h3>
+                <p>El modelo económico venezolano, altamente dependiente del petróleo, mostró sus fracturas estructurales casi de inmediato en el mandato de Maduro.</p>
+                
+                <ul class="lista-causas">
+                    <li>
+                        <strong>La caída del petróleo y la destrucción de PDVSA:</strong>
+                        <p>En 2014, los precios internacionales del crudo se desplomaron. Sin embargo, el golpe definitivo fue la caída de la producción interna de Petróleos de Venezuela (PDVSA) debido a la falta de inversión, la pérdida de personal técnico y denuncias masivas de corrupción. La producción pasó de casi 3 millones de barriles diarios a menos de 500.000 en su peor momento.</p>
+                    </li>
+                    <li>
+                        <strong>Hiperinflación y pérdida del cono monetario:</strong>
+                        <p>Para financiar el déficit, el Banco Central imprimió dinero sin respaldo. Esto desató un ciclo de hiperinflación destructivo (que alcanzó su pico en 2018 con tasas superiores al <strong>130.000%</strong> según el BCV). El bolívar perdió su valor por completo, obligando al gobierno a realizar múltiples reconversiones monetarias (quitando ceros a la moneda) hasta que la economía se dolarizó de facto de manera informal.</p>
+                    </li>
+                    <li>
+                        <strong>Contracción del PIB:</strong>
+                        <p>Entre 2013 y 2020, la economía venezolana se contrajo en más de un <strong>75%</strong>. Es decir, el país redujo su actividad económica a una cuarta parte de lo que era al inicio del periodo, una destrucción de riqueza comparable únicamente a la de naciones en guerra declarada.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="fractura-social">
+                <h3>2. Fractura Social y Emergencia Humanitaria</h3>
+                <p>La consecuencia directa del colapso macroeconómico fue la pulverización del tejido social y de las condiciones mínimas de vida.</p>
+
+                <ul class="lista-impactos">
+                    <li>
+                        <strong>Desabastecimiento e Inseguridad Alimentaria:</strong>
+                        <p>Los férreos controles de precios y de cambio destruyeron la producción nacional y paralizaron las importaciones del sector privado. El país vivió escenas de largas filas de ciudadanos buscando productos básicos como harina, leche o medicamentos. La escasez dio paso a una crisis alimentaria donde el salario mínimo no alcanzaba para cubrir la canasta básica, obligando al gobierno a implementar los CLAP (bolsas de alimentos subsidiados), un mecanismo que la ONU criticó por su uso como herramienta de control social.</p>
+                    </li>
+                    <li>
+                        <strong>El Colapso Sanitario y de Servicios:</strong>
+                        <p>El sistema de salud pública, que ya arrastraba deficiencias, se desmoronó. Los hospitales se quedaron sin insumos básicos, electricidad ni agua corriente. Enfermedades que habían sido erradicadas décadas atrás, como la malaria y la difteria, reaparecieron con fuerza. Paralelamente, los servicios básicos sufrieron un deterioro crónico: los cortes de luz diarios se volvieron la norma, culminando en el masivo apagón nacional de marzo de 2019 que paralizó el país por casi una semana.</p>
+                    </li>
+                    <li>
+                        <strong>La Ola Migratoria:</strong>
+                        <p>La falta de un horizonte económico y la inseguridad empujaron a la población a abandonar el país en masa. A partir de 2015, el flujo migratorio se transformó en un éxodo continuo a pie, en autobús o por mar, sumando millones de refugiados y migrantes venezolanos en todo el mundo, un fenómeno que transformó la demografía nacional y el panorama social de toda Sudamérica.</p>
+                    </li>
+                    <img src="box.gif" alt="nico box gif" width="300" height="200">
+                </ul>
+            </section>
+        </article>
+    </section>
+
+    <section id="seccion-captura">
+        <article class="evento-captura">
+            <header>
+                <h2>La captura de Nicolás Maduro: 3 de enero de 2026</h2>
+                <p class="introduccion">
+                    El <strong>3 de enero de 2026</strong>, el mandato de Nicolás Maduro llegó a un abrupto final cuando fue capturado y extraído de Venezuela mediante una operación militar sin precedentes ejecutada por fuerzas de Estados Unidos, marcando el colapso definitivo de su régimen.
+                </p>
+            </header>
+
+            <figure class="imagen-destacada">
+                <img src="ruta-de-la-imagen/maduro-captura.jpg" alt="Nicolás Maduro tras ser capturado por fuerzas estadounidenses a bordo del USS Iwo Jima">
+                <figcaption>Nicolás Maduro a bordo del USS Iwo Jima tras su captura en la Operación Resolución Absoluta.</figcaption>
+            </figure>
+
+            <section class="operacion-militar">
+                <h3>La Operación "Resolución Absoluta"</h3>
+                <p>Durante la noche y la madrugada del 3 de enero, el gobierno de Estados Unidos, bajo las órdenes del presidente Donald Trump, llevó a cabo una acción militar táctica en Caracas.</p>
+                
+                <ul class="detalles-operacion">
+                    <li>
+                        <strong>La incursión:</strong> Utilizando helicópteros de carga pesada y equipos especializados, fuerzas de élite estadounidenses (incluyendo la Fuerza Delta y agentes de la DEA) incursionaron en puntos estratégicos de la capital venezolana.
+                    </li>
+                    <li>
+                        <strong>La captura:</strong> Maduro y su esposa, Cilia Flores, fueron detenidos mientras dormían en su residencia y extraídos del país en la oscuridad de la noche, aprovechando un apagón en la ciudad.
+                    </li>
+                    <li>
+                        <strong>El anuncio:</strong> A las pocas horas, Donald Trump confirmó la noticia a través de sus redes sociales, publicando una fotografía de Maduro capturado a bordo del buque de asalto anfibio <em>USS Iwo Jima</em>, y declarando que había sido "capturado con éxito".
+                    </li>
+                    <img src="nicocapturado.gif" alt="nico capturado gif" width="300" height="200">
+                </ul>
+            </section>
+
+            <section class="proceso-judicial">
+                <h3>Traslado y cargos en Nueva York</h3>
+                <p>Tras ser sacados del espacio aéreo venezolano, Maduro y Flores fueron trasladados a Estados Unidos. Aterrizaron en una base militar en Nueva York a bordo de un avión Boeing 757.</p>
+                <p>Su destino final fue el Centro de Detención Metropolitano en Brooklyn, una prisión federal de máxima seguridad. Allí, la justicia estadounidense (en el Distrito Sur de Nueva York) les imputó formalmente cargos por <strong>narcoterrorismo, conspiración para la importación de cocaína y posesión de armas letales</strong>, reactivando un expediente judicial que el Departamento de Justicia mantenía abierto desde 2020. Ambos se declararon "no culpables" en su primera audiencia.</p>
+            </section>
+
+            <section class="impacto-politico">
+                <h3>El impacto inmediato en Venezuela</h3>
+                <p>La sustracción del líder chavista generó un vacío de poder inmediato y una sacudida política total:</p>
+                
+                <ol class="lista-consecuencias">
+                    <li>
+                        <strong>Presidencia interina:</strong> Horas después de la captura, la vicepresidenta ejecutiva, Delcy Rodríguez, apareció en cadena nacional para asumir las funciones de "presidenta encargada" y declaró un estado de conmoción interna, denunciando el operativo como una violación al derecho internacional.
+                    </li>
+                    <li>
+                        <strong>Reacción internacional:</strong> La comunidad global se dividió entre quienes celebraron la caída del régimen como un acto de justicia frente a violaciones de derechos humanos, y quienes condenaron la intervención militar estadounidense como una transgresión a la soberanía venezolana.
+                    </li>
+                    <li>
+                        <strong>Llamado a elecciones:</strong> Figuras de la oposición comenzaron a presionar de inmediato para la convocatoria de elecciones presidenciales libres, marcando el inicio de una incierta y tensa transición democrática.
+                    </li>
+                </ol>
+            </section>
+        </article>
+    </section>
+
+    <section id="seccion-memes" class="memes-maduro">
+        <h2>Momentos y Memes Más Virales de Nicolás Maduro</h2>
+        <p>A lo largo de su mandato, los errores de oratoria, las declaraciones inusuales y las transmisiones oficiales de Maduro se convirtieron frecuentemente en material de sátira y memes en las redes sociales.</p>
+
+        <dl class="lista-memes">
+            <dt><strong>1. El "Pajarito Chiquitico"</strong></dt>
+            <dd>
+                <p>Ocurrió durante la campaña electoral de 2013. Maduro aseguró en televisión nacional que, mientras oraba en una pequeña capilla, un "pajarito chiquitico" se le había acercado, había silbado y él había sentido que era el espíritu de Hugo Chávez dándole su bendición. La historia desató miles de parodias, animaciones y memes en toda América Latina.</p>
+            </dd>
+
+            <dt><strong>2. La "Multiplicación de los Penes"</strong></dt>
+            <dd>
+                <p>Durante un discurso público sobre educación y valores, Maduro cometió un lapsus lingüístico al intentar citar el pasaje bíblico de los panes y los peces. En su lugar, dijo: <em>"Tenemos que multiplicarnos, así como Cristo multiplicó los penes... perdón, los panes y los peces"</em>. El video del error se volvió un fenómeno viral instantáneo.</p>
+            </dd>
+
+            <dt><strong>3. Maduro comiendo una empanada en cadena nacional</strong></dt>
+            <dd>
+                <p>En 2017, durante una transmisión obligatoria de radio y televisión ("cadena nacional") desde el Palacio de Miraflores, Maduro pensó que las cámaras no lo estaban enfocando y sacó una empanada de un cajón de su escritorio para darle un mordisco rápido. El plano general lo capturó en vivo, generando una ola masiva de memes sobre el hambre, los "snacks secretos" de oficina y la crisis del país.</p>
+            </dd>
+
+            <dt><strong>4. "Súper Bigote" (Super Mustache)</strong></dt>
+            <dd>
+                <p>A finales de 2021, la televisión estatal venezolana comenzó a transmitir una serie de dibujos animados donde Maduro aparece retratado como un superhéroe de cómics llamado "Súper Bigote", que combate al imperialismo estadounidense con su "mano de hierro". Aunque nació como propaganda oficial, las redes sociales lo adoptaron rápidamente de forma irónica para crear innumerables memes y parodias.</p>
+            </dd>
+
+            <dt><strong>5. Las dificultades con el inglés ("Greiscol" y "Donald Trump")</strong></dt>
+            <dd>
+                <p>Sus constantes intentos de enviar mensajes en inglés a mandatarios estadounidenses dejaron frases icónicas en la cultura de internet. Momentos como cuando intentó pronunciar <em>"White House"</em> (Casa Blanca), sus reclamos a Donald Trump diciendo <em>"Not in that way"</em> o cuando pronunció la escuela pública <em>Greenschool</em> como "Greiscol" poblaron los hilos de Twitter y videos de TikTok durante años.</p>
+            </dd>
+        </dl>
+    </section>
+
+    <footer>
+        <p>Página de propiedad de Christofer Hernandez</p>
+        <p>Email: christoferponceh@gmail.com</p>
+    </footer>
+
+</body>
+</html>
